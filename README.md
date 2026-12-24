@@ -1,3 +1,5 @@
+[En Construction] [English Version in Construction : README_ENGLISH.md]
+
 # Projet d’anglais
 
 Dans ce projet de cours, nous avons réalisé un projet d’anglais en binôme. Le projet contient un jeu Godot et des scripts Python de génération. Ces scripts portent sur des mots, des phrases, des calculs et des positions. Le jeu contient des sprites, des sons et des fichiers audio nommés d’après des mots.
